@@ -6,8 +6,10 @@ Here I am starting to get familiar with markdown
 | silver chest | 3 hours |
 | golden chest | 8 hours |
 | epic chest | 12 hours |## # ## ### ********
+
+![image](https://github.com/DimaKalenkavitski/sketches-for-portfolio-/assets/144209389/e3d0b0a4-414d-433e-bfee-562fca57c969)
+
 ## heading 2
-IMG-20230902-WA0016.jpg
 
 ### heading 3
 
