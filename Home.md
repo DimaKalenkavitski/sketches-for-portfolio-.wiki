@@ -11,6 +11,8 @@ Here I am starting to get familiar with markdown
 
 https://github.com/DimaKalenkavitski/sketches-for-portfolio-/blob/main/IMG-20230902-WA0016.jpg
 
+[my mail](mailto:dimakalenkavitski@gmail.com) 
+
 ## heading 2
 
 ### heading 3
