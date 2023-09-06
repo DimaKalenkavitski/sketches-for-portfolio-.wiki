@@ -16,8 +16,8 @@ https://github.com/DimaKalenkavitski/sketches-for-portfolio-/blob/main/IMG-20230
 ## heading 2
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?mbHWKxda0nU">
+         <img src="https://img.youtube.com/vi/mbHWKxda0nU/0.jpg" style="width:100%;">
       </a>
 </div>
 
