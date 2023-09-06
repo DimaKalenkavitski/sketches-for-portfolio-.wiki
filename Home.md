@@ -9,6 +9,8 @@ Here I am starting to get familiar with markdown
 
 ![image](https://github.com/DimaKalenkavitski/sketches-for-portfolio-/assets/144209389/e3d0b0a4-414d-433e-bfee-562fca57c969)
 
+https://github.com/DimaKalenkavitski/sketches-for-portfolio-/blob/main/IMG-20230902-WA0016.jpg
+
 ## heading 2
 
 ### heading 3
